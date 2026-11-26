@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greeting Card Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="editor" aria-labelledby="editor-title">
+      <p class="eyebrow">Make someone's day</p>
+      <h1 id="editor-title">Greeting Card Studio</h1>
+      <p class="intro">Create a personal greeting card and watch your changes appear instantly.</p>
+      <form id="card-form">
+        <label for="recipient">Recipient's name</label>
+        <input id="recipient" type="text" maxlength="40" placeholder="e.g. Alex" value="Alex" />
+        <label for="message">Your message</label>
+        <textarea id="message" maxlength="220" rows="5" placeholder="Write something thoughtful...">Wishing you a wonderful day filled with smiles, joy, and beautiful moments!</textarea>
+        <div class="counter"><span id="message-count">0</span>/220 characters</div>
+        <label for="occasion">Occasion</label>
+        <select id="occasion">
+          <option value="birthday">Birthday</option>
+          <option value="congratulations">Congratulations</option>
+          <option value="thankyou">Thank you</option>
+          <option value="celebration">Just because</option>
+        </select>
+        <label for="theme">Color theme</label>
+        <select id="theme">
+          <option value="rose">Rose</option>
+          <option value="sky">Sky</option>
+          <option value="mint">Mint</option>
+          <option value="lavender">Lavender</option>
+        </select>
+        <div class="actions">
+          <button type="button" id="surprise">✨ Surprise me</button>
+          <button type="button" id="download" class="secondary">↓ Save as image</button>
+        </div>
+      </form>
+    </section>
+    <section class="preview-section" aria-label="Live card preview">
+      <div class="preview-heading"><h2>Live preview</h2><span>Updates as you type</span></div>
+      <article class="greeting-card" id="greeting-card" data-theme="rose">
+        <div class="ornament ornament-one" aria-hidden="true">✦</div>
+        <div class="ornament ornament-two" aria-hidden="true">✧</div>
+        <div class="ornament ornament-three" aria-hidden="true">●</div>
+        <div class="confetti" id="confetti" aria-hidden="true"></div>
+        <div class="card-content">
+          <div class="card-icon" id="card-icon" aria-hidden="true">🎂</div>
+          <p class="card-kicker">A little note for you</p>
+          <h2 id="card-title">Happy Birthday!</h2>
+          <h3 id="card-recipient">Alex</h3>
+          <p id="card-message">Wishing you a wonderful day filled with smiles, joy, and beautiful moments!</p>
+          <div class="card-footer">Made with <span aria-label="love">♥</span> just for you</div>
+        </div>
+      </article>
+      <p class="hint">Tip: choose an occasion, change the colors, or try “Surprise me”.</p>
+    </section>
+  </main>
+</body>
+</html>
